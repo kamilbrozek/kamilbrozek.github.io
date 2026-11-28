@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloudveo – Kamil Brożek | Coming Soon</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .spacer {
+            height: 20px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 56px 40px;
+            max-width: 540px;
+            width: 100%;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #eff6ff;
+            color: var(--primary);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: var(--border);
+            margin: 28px 0;
+        }
+
+        .contact-link {
+            display: inline-block;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: opacity 0.2s;
+        }
+
+        .contact-link:hover {
+            opacity: 0.75;
+            text-decoration: underline;
+        }
+
+        .company-meta {
+            margin-top: 24px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        footer {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 480px) {
+            .card { padding: 40px 24px; }
+            h1 { font-size: 1.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="spacer"></div>
+
+    <main class="card">
+        <div class="badge">Coming Soon</div>
+        <h1>Cloudveo</h1>
+        <p class="subtitle">Kamil Brożek</p>
+        
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+            Our new website is currently under construction.<br>
+            Stay tuned for updates.
+        </p>
+
+        <div class="divider"></div>
+
+        <a href="mailto:contact@cloudveo.pl" class="contact-link">contact@cloudveo.pl</a>
+
+        <div class="company-meta">
+            Cloudveo Kamil Brożek<br>
+            Tax ID (NIP): [Your NIP] &bull; REGON: [Your REGON]
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Cloudveo Kamil Brożek
+    </footer>
+
+</body>
+</html>
